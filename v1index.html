@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d16">
+  <title>CyberVault — Your private space</title>
+  <link rel="stylesheet" href="v1style.css">
+</head>
+<body>
+  <main class="shell">
+    <aside class="story">
+      <div class="logo">
+        <span class="mark">C</span><span>CYBER<b>VAULT</b></span>
+      </div>
+
+      <div class="story-copy">
+        <div class="overline">● YOUR PRIVATE CLOUD</div>
+        <h1>Own your<br>digital <em>space.</em></h1>
+        <p>One home for your files. Built around privacy, designed for control, and ready for everything you create.</p>
+
+        <div class="vault">
+          <div class="orbit"></div>
+          <div class="orbit two"></div>
+          <div class="vault-icon"><div class="wheel"></div></div>
+          <span class="tag one">PRIVATE BY DESIGN</span>
+          <span class="tag two">● VAULT STATUS: READY</span>
+        </div>
+      </div>
+
+      <div class="story-foot">
+        ◇ &nbsp; Your data. Your rules. &nbsp; · &nbsp; Security-first project prototype
+      </div>
+    </aside>
+
+    <section class="panel">
+      <div class="auth">
+        <div class="mobile-logo logo">
+          <span class="mark">C</span><span>CYBER<b>VAULT</b></span>
+        </div>
+
+        <div class="topline">
+          <span>ACCOUNT ACCESS</span>
+          <span class="online">● SYSTEM ONLINE</span>
+        </div>
+
+        <div class="tabs">
+          <button id="loginTab" class="tab active" type="button">Sign in</button>
+          <button id="registerTab" class="tab" type="button">Create account</button>
+        </div>
+
+        <header class="intro">
+          <div class="eyebrow" id="eyebrow">WELCOME BACK</div>
+          <h2 id="heading">Enter your vault.</h2>
+          <p id="description">Sign in to continue to your secure workspace.</p>
+        </header>
+
+        <form id="authForm" novalidate>
+          <div class="field" id="nameField" hidden>
+            <label for="fullName">FULL NAME</label>
+            <div class="input">
+              <span aria-hidden="true">♙</span>
+              <input id="fullName" type="text" placeholder="Your full name" autocomplete="name">
+            </div>
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">EMAIL ADDRESS</label>
+            <div class="input">
+              <span aria-hidden="true">✉</span>
+              <input id="email" type="email" placeholder="name@example.com" autocomplete="email">
+            </div>
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="password">PASSWORD</label>
+              <button class="text-btn" id="forgot" type="button">Forgot password?</button>
+            </div>
+            <div class="input">
+              <span aria-hidden="true">⌑</span>
+              <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password">
+              <button class="reveal" type="button" data-show="password" aria-label="Show password">SHOW</button>
+            </div>
+            <small class="error" id="passwordError"></small>
+            <div class="strength" id="strengthField" hidden>
+              <div class="meter"><span id="strengthBar"></span></div>
+              <span id="strengthText">Password strength</span>
+            </div>
+          </div>
+
+          <div class="field" id="confirmField" hidden>
+            <label for="confirmPassword">CONFIRM PASSWORD</label>
+            <div class="input">
+              <span aria-hidden="true">⌑</span>
+              <input id="confirmPassword" type="password" placeholder="Enter password again" autocomplete="new-password">
+              <button class="reveal" type="button" data-show="confirmPassword" aria-label="Show confirmation password">SHOW</button>
+            </div>
+            <small class="error" id="confirmError"></small>
+          </div>
+
+          <label class="terms" id="termsField" hidden>
+            <input type="checkbox" id="terms">
+            <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</span>
+          </label>
+          <small class="error" id="termsError"></small>
+
+          <button class="submit" type="submit">
+            <span id="submitText">Unlock my vault</span><span aria-hidden="true">↗</span>
+          </button>
+          <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+        </form>
+
+        <div class="switch" id="switchLine">
+          New to CyberVault?
+          <button id="switchButton" type="button">Create an account</button>
+        </div>
+
+        <div class="privacy">◇ &nbsp; PRIVACY IS NOT AN AFTERTHOUGHT</div>
+      </div>
+
+      <footer class="footer">
+        <span>CYBERVAULT PROTOTYPE</span><span>© 2026</span>
+      </footer>
+    </section>
+  </main>
+  <script src="v1scriptbkd.js"></script>
+</body>
+</html>
